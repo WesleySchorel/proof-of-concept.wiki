@@ -32,4 +32,4 @@ Frontend aanvragen aanmaken, overzicht, inzien, beoordelen.
 
 ## Oplevering
 
-Donderdag 22 juli om 14:00 
+Donderdag 22 juni om 14:00 
