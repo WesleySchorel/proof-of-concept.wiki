@@ -17,11 +17,14 @@ Matthijs Krempel
 
 ## Vragen
 
-- Vraag over live versie. Moeten daar nog extra's aan toegevoegd worden?
-- Vraag naar assets.
-- Technieken die zij gebruiken? Zoals CDN's?
-- Waar moeten we extra aandacht aan besteden. Bijv performance en/of accessability?
-- Styleguide?
+- Wat is de opdracht?
+- Heeft u bestaande content die wij kunnen gebruiken?
+- Wie is de eindgebruiker?
+- Wanneer moeten wij het opleveren?
+- Zijn er regels waar wij ons aan moeten houden?
+- Wat zijn de toegankelijkheids eisen?
+- Is er een styleguide?
+- Wat zijn uw contact gegevens?
 
 ## Opdracht
 
